@@ -8,24 +8,22 @@ class MyStack {
 
     public void push(int x) {
 
-        int n = Q.size();
-
+        int n=Q.size();
         Q.add(x);
-
-        for(int i = 0; i < n; i++) {
+        for(int i=0;i<n;i++){
             Q.add(Q.remove(0));
         }
     }
 
-    public int pop() {
+    public int pop(){
         return Q.remove(0);
     }
 
-    public int top() {
+    public int top(){
         return Q.get(0);
     }
 
-    public boolean empty() {
+    public boolean empty(){
         return Q.isEmpty();
     }
 }
